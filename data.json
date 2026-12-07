@@ -139,8 +139,10 @@
             "name": "Nadia",
             "card_code": "N111",
             "pin": "2247",
-            "job": "None",
-            "jobs": [],
+            "job": "Classroom Assistant",
+            "jobs": [
+                "Classroom Assistant"
+            ],
             "balance": 250.0,
             "tax_owed": 0.0,
             "unpaid_tax_months": 0,
